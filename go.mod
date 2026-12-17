@@ -1,4 +1,4 @@
-module github.com/takoyakeeb/takoyaki8
+module github.com/takoyakeeb/tinykee
 
 go 1.22.1
 
