@@ -5,7 +5,7 @@ package main
 import "machine"
 
 // このファイルは、機種 takoyaki0(entry。基板 rev1.0)の値をまとめた場所。
-// ビルドするときに -tags takoyaki0 を付けたときだけ使われる(付けないときは model_takoyaki8.go)。
+// ビルドするときに -tags takoyaki0 を付けたときだけ使われる(タグを付けないと、model_none.go のエラーで止まる)。
 //   tinygo build -target=waveshare-rp2040-zero -tags takoyaki0 -o <出力ファイル> .
 // takoyaki0 は、ピンと行列が takoyaki8 と同じ。違いは、機種名と、使う部品(LED は RP2040-Zero の1個だけ、OLED なし)。
 // 機種がコアに渡すもの: 機種名、行と列のピン、レイヤー数、初期キーマップ、レイヤー名の初期値、
