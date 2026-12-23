@@ -1,7 +1,7 @@
 package main
 
 // レイヤー切り替えキー(MO / TG / TO)の処理をまとめたファイル。
-// keycode の値は tinykeemap の docs/protocol.md §2 と同じ(QMK の現行の値)。
+// keycode の値は docs/protocol.md §2 と同じ(QMK の現行の値)。
 // 動きの決まりは protocol.md §3 の「レイヤーの動き」。
 
 // layerKind は、レイヤー切り替えキーの種類。

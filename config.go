@@ -10,7 +10,7 @@ import (
 
 // ===== ファームの情報(INFOコマンドで返す値の元) =====
 const (
-	protocolVersion = 1       // tinykeemap の docs/protocol.md の proto と同じ値
+	protocolVersion = 1       // docs/protocol.md の proto と同じ値
 	firmwareVersion = "0.6.1" // ファームウェアのバージョン
 )
 

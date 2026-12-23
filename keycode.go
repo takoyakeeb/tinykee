@@ -1,6 +1,6 @@
 package main
 
-// キーコード。tinykeemap の docs/protocol.md と同じ値を使う。
+// キーコード。docs/protocol.md と同じ値を使う。
 // 下位8bitは USB HID Usage ID(QMKの基本キーコードと同じ)。
 // 名前もQMKに合わせてある(KC_A など)。必要になったら足していく。
 const (

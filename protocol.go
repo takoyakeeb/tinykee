@@ -5,7 +5,7 @@ import (
 	"strings"
 )
 
-// tinykeemap との通信プロトコル(tinykeemap の docs/protocol.md、Draft v1)の実装。
+// tinykeemap との通信プロトコル(docs/protocol.md、Draft v1)の実装。
 // 1行のコマンドを受け取り、応答の1行(末尾の改行なし)を返す。
 //
 // INFO / GET / SET / DUMP はRAMのキーマップを読み書きする。

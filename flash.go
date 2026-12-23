@@ -6,7 +6,7 @@ import (
 	"machine"
 )
 
-// キーマップのFlash保存(tinykeemap の docs/protocol.md §4 の形式)。
+// キーマップのFlash保存(docs/protocol.md §4 の形式)。
 //
 // 保存先は、TinyGoが使ってよいと教えてくれるFlash領域の「最後の1セクタ(4096バイト)」。
 // ファームの大きさが変わっても位置が動かない。ファーム本体には重ならない。
